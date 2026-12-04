@@ -1,0 +1,10 @@
+﻿__pycache__/
+*.pyc
+.DS_Store
+.sac_trash/
+.sfd_trash/
+.sac_history.json
+.sac_rules.json
+dist/
+build/
+*.egg-info/
